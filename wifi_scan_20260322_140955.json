@@ -1,0 +1,149 @@
+{
+    "timestamp": "20260322_140955",
+    "type": "wifi_scan",
+    "data": [
+        {
+            "ssid": "Galaxy A04e 2137",
+            "auth": "WPA2-Personal",
+            "password": "01234568",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Galaxy A04e 9fea",
+            "auth": "WPA2-Personal",
+            "password": "rxos9274",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Galaxy A14 6D67",
+            "auth": "WPA2-Personal",
+            "password": "rantsoti58077",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Data eaka  nnake",
+            "auth": "Unknown",
+            "password": "Not found",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Galaxy A04e 63f1",
+            "auth": "WPA2-Personal",
+            "password": "1502MPBB",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "LuctAdmin2",
+            "auth": "WPA2-Personal",
+            "password": "bb5566limkokwing",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "LWKLS",
+            "auth": "WPA2-Personal",
+            "password": "LIMKO@2025",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Galaxy A05 97a2",
+            "auth": "WPA2-Personal",
+            "password": "12345678",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "DESKTOP-VH8M630 5118",
+            "auth": "WPA2-Personal",
+            "password": "c0&X3296",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "DESKTOP-21ATSCV 6186",
+            "auth": "WPA2-Personal",
+            "password": "makopoi1919",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "DESKTOP-Q7Q7CL1 0805",
+            "auth": "WPA2-Personal",
+            "password": "9H5,20h1",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "IEASUN-4CF8",
+            "auth": "WPA2-Personal",
+            "password": "Condom@dickdock27",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Galaxy A06 2eab",
+            "auth": "WPA2-Personal",
+            "password": "thuwa123456",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Kicka 6 Plus 4G",
+            "auth": "WPA2-Personal",
+            "password": "lebohang",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Roozy",
+            "auth": "WPA2-Personal",
+            "password": "GHOST300",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Dee\u0001???",
+            "auth": "Unknown",
+            "password": "Not found",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Sechocha Ultra",
+            "auth": "WPA2-Personal",
+            "password": "........",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Galaxy A0214FC",
+            "auth": "WPA2-Personal",
+            "password": "htnp7739",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "DESKTOP-E0ILNFO 4827",
+            "auth": "WPA2-Personal",
+            "password": "3*363fT6",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Chakela Jnr",
+            "auth": "WPA2-Personal",
+            "password": "PASSWORD3",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "T Master",
+            "auth": "WPA2-Personal",
+            "password": "thibelidickdock13",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "Kat",
+            "auth": "WPA2-Personal",
+            "password": "ndaemokoena",
+            "strength": "N/A"
+        },
+        {
+            "ssid": "HONOR X5 Plus",
+            "auth": "WPA2-Personal",
+            "password": "24682468",
+            "strength": "N/A"
+        }
+    ],
+    "target": {
+        "bssid": null,
+        "ip": null,
+        "ssid": null
+    }
+}

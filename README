@@ -1,0 +1,64 @@
+# Cross-Platform WiFi Security Testing Tool
+
+A powerful, cross-platform WiFi security testing tool designed for both Windows and Linux/Kali Linux systems. This tool provides network discovery, WiFi scanning, and security testing capabilities with OS-specific optimizations.
+
+## ⚠️ Legal Disclaimer
+
+**IMPORTANT**: This tool is for educational and authorized security testing purposes only. 
+- Only use on networks you own or have explicit permission to test
+- Unauthorized network attacks are illegal in most jurisdictions
+- The author assumes no liability for misuse of this tool
+- Always comply with local laws and regulations
+
+## 🌟 Features
+
+### Cross-Platform Support
+- **Windows**: Network discovery, ARP scanning, port scanning, WiFi profile enumeration
+- **Linux/Kali**: Full WiFi security testing suite including monitor mode, packet injection, and advanced attacks
+
+### Core Capabilities
+
+#### Network Discovery
+- Ping sweep (cross-platform)
+- ARP scanning with Scapy
+- Nmap integration for detailed scans
+- Active device enumeration
+
+#### WiFi Analysis (Linux Only)
+- WiFi network scanning with airodump-ng
+- Client device discovery
+- Channel and signal strength analysis
+- Wifite automated scanning
+
+#### Security Testing Features
+- **Deauthentication attacks** (Linux)
+- **WPA handshake capture** (Linux)
+- **ARP spoofing** (Linux)
+- **Port scanning** (Cross-platform)
+- **DOS simulation** (Windows)
+
+## 📋 System Requirements
+
+### Windows
+- Windows 7/8/10/11
+- Python 3.6 or higher
+- Administrator privileges (recommended)
+- Wireless adapter (for WiFi scanning)
+
+### Linux/Kali
+- Kali Linux or any Debian-based distribution
+- Python 3.6 or higher
+- Root privileges
+- Compatible wireless adapter with monitor mode support
+
+## 🔧 Installation
+
+### Windows Installation
+
+1. **Install Python 3.6+**
+   - Download from [python.org](https://www.python.org/downloads/)
+   - Check "Add Python to PATH" during installation
+
+2. **Install Required Python Packages**
+   ```bash
+   pip install scapy wmi psutil
